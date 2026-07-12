@@ -1,0 +1,1 @@
+from CNN_Classifier_for_Chicken_disease import logger
